@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bocaditos & Buffet | Helga López</title>
+<link rel="icon" href="https://i.pinimg.com/736x/d5/12/0d/d5120d05340771cdd16deaf372735866.jpg">
+<script src="https://cdn.tailwindcss.com"></script>
+
+<style>
+.hero-bg{
+  background-image: linear-gradient(rgba(0,0,0,0.65),rgba(0,0,0,0.75)),
+  url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1470&q=80');
+  background-size:cover;
+  background-position:center;
+}
+
+.table-style th{
+  background:#f3f4f6;
+  font-weight:600;
+}
+
+.table-style td, .table-style th{
+  padding:12px;
+  border-bottom:1px solid #e5e7eb;
+}
+
+.table-style tr:hover{
+  background:#f9fafb;
+}
+
+.section-title{
+  position:relative;
+  display:inline-block;
+}
+
+.section-title::after{
+  content:"";
+  width:60%;
+  height:3px;
+  background:#f59e0b;
+  position:absolute;
+  left:20%;
+  bottom:-8px;
+  border-radius:5px;
+}
+</style>
+</head>
+
+<body class="bg-gray-50 text-gray-800">
+
+<!-- HERO -->
+<header class="hero-bg h-screen flex flex-col justify-center items-center text-white text-center px-6">
+  <div class="max-w-3xl">
+    <h1 class="text-5xl md:text-6xl font-bold tracking-wide">Bocaditos & Buffet</h1>
+    <p class="mt-6 text-xl opacity-90">Sabores únicos para tus mejores momentos</p>
+    <p class="mt-2 text-lg opacity-80">By Helga López</p>
+    <a href="#dulces" class="mt-8 inline-block bg-amber-500 hover:bg-amber-600 text-white font-semibold px-8 py-3 rounded-full transition">
+      Ver lista completa
+    </a>
+  </div>
+</header>
+
+<!-- SERVICIOS -->
+<section class="max-w-6xl mx-auto px-6 py-16 grid grid-cols-1 md:grid-cols-3 gap-10">
+  <div class="bg-white p-8 rounded-2xl shadow-lg text-center">
+    <h3 class="text-2xl font-semibold mb-4 text-amber-600">Buffets</h3>
+    <p class="text-gray-600">Cumpleaños, matrimonios, eventos corporativos y más. Preparaciones frescas y caseras para compartir.</p>
+  </div>
+  <div class="bg-white p-8 rounded-2xl shadow-lg text-center">
+    <h3 class="text-2xl font-semibold mb-4 text-amber-600">Bocaditos Dulces</h3>
+    <p class="text-gray-600">Mini alfajores, tartaletas, brownies y más delicias para endulzar cada ocasión especial.</p>
+  </div>
+  <div class="bg-white p-8 rounded-2xl shadow-lg text-center">
+    <h3 class="text-2xl font-semibold mb-4 text-amber-600">Bocaditos Salados</h3>
+    <p class="text-gray-600">Petipanes, humitas, mini pizzas y más sabores salados perfectos para tus eventos.</p>
+  </div>
+</section>
+
+<!-- DULCES -->
+<section id="dulces" class="py-16 px-6 max-w-5xl mx-auto">
+  <h2 class="text-3xl font-bold text-center mb-12 section-title">🍬 Bocaditos Dulces</h2>
+  <div class="overflow-x-auto bg-white rounded-xl shadow-md">
+    <table class="w-full text-sm md:text-base table-style">
+      <thead>
+        <tr>
+          <th>Bocadito</th>
+          <th>25 unid.</th>
+          <th>50 unid.</th>
+          <th>100 unid.</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Mini Alfajores de Maicena</td><td>S/27</td><td>S/45</td><td>S/90</td></tr>
+        <tr><td>Tartaletas de Fresa</td><td>S/30</td><td>S/60</td><td>S/120</td></tr>
+        <tr><td>Bombones de Chocolate</td><td>S/30</td><td>S/60</td><td>S/120</td></tr>
+        <tr><td>Galletas de Mermelada</td><td>S/27</td><td>S/45</td><td>S/90</td></tr>
+        <tr><td>Galletas con Chispas de Chocolate</td><td>S/27</td><td>S/45</td><td>S/90</td></tr>
+        <tr><td>Mini Pie de Manzana</td><td>S/30</td><td>S/60</td><td>S/120</td></tr>
+        <tr><td>Mini Brownies</td><td>S/30</td><td>S/60</td><td>S/120</td></tr>
+        <tr><td>Mini Pie de Limón</td><td>S/30</td><td>S/60</td><td>S/120</td></tr>
+        <tr><td>Mini Piononos con Manjar</td><td>S/30</td><td>S/60</td><td>S/120</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- SALADOS -->
+<section id="salados" class="py-16 px-6 max-w-5xl mx-auto">
+  <h2 class="text-3xl font-bold text-center mb-12 section-title">🥪 Bocaditos Salados</h2>
+  <div class="overflow-x-auto bg-white rounded-xl shadow-md">
+    <table class="w-full text-sm md:text-base table-style">
+      <thead>
+        <tr>
+          <th>Bocadito</th>
+          <th>25 unid.</th>
+          <th>50 unid.</th>
+          <th>100 unid.</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Petipanes con Pollo</td><td>S/30</td><td>S/60</td><td>S/120</td></tr>
+        <tr><td>Juanecitos</td><td>S/30</td><td>S/60</td><td>S/120</td></tr>
+        <tr><td>Humitas</td><td>S/30</td><td>S/60</td><td>S/120</td></tr>
+        <tr><td>Mini Hamburguesitas</td><td>S/30</td><td>S/60</td><td>S/120</td></tr>
+        <tr><td>Mini Pizzas</td><td>S/30</td><td>S/60</td><td>S/120</td></tr>
+        <tr><td>Tequeños (Queso/Hot Dog)</td><td>S/27</td><td>S/45</td><td>S/90</td></tr>
+        <tr><td>Brochetas de Pollo</td><td>S/35</td><td>S/70</td><td>S/140</td></tr>
+        <tr><td>Alitas Brosters</td><td>S/40</td><td>S/80</td><td>S/160</td></tr>
+        <tr><td>Triples de Jamón y Queso</td><td>S/35</td><td>S/70</td><td>S/140</td></tr>
+        <tr><td>Empanaditas de Pollo</td><td>S/30</td><td>S/60</td><td>S/120</td></tr>
+        <tr><td>Empanaditas de Carne</td><td>S/35</td><td>S/70</td><td>S/140</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- FOOTER COMERCIAL -->
+<footer class="bg-gray-900 text-white py-14 text-center">
+  <h2 class="text-2xl font-semibold mb-3">Haz tu pedido con anticipación</h2>
+  <p class="mb-6 opacity-80">Atendemos eventos pequeños y grandes.</p>
+  <a href="https://wa.me/51907444411?text=%C2%A1Hola%20Sra%20Helga!%20Deseo%20información%20sobre%20bocaditos"
+     target="_blank"
+     class="bg-green-500 hover:bg-green-600 px-8 py-3 rounded-full font-semibold transition">
+     Pedir por WhatsApp
+  </a>
+  <p class="mt-6 text-sm opacity-60">© 2026 Helga López - Todos los derechos reservados</p>
+</footer>
+
+</body>
+</html>
